@@ -78,3 +78,7 @@ Tear it all down with `sam delete`.
 ## Data source
 
 Weather data from [Open-Meteo](https://open-meteo.com/) (CC BY 4.0).
+
+## License
+
+[MIT](LICENSE) © 2026 Marcus Mah
